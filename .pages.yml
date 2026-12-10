@@ -1,0 +1,32 @@
+media:
+  input: assets
+  output: assets
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: projects.json
+    list: true
+    fields:
+      - name: id
+        type: string
+      - name: number
+        type: string
+      - name: name
+        type: string
+      - name: category
+        type: string
+      - name: tag
+        type: string
+      - name: description
+        type: text
+      - name: role
+        type: text
+      - name: focus
+        type: string
+        list: true
+      - name: images
+        type: image
+        list: true
+      - name: videoUrl
+        type: string
