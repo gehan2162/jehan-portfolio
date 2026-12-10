@@ -1,0 +1,13 @@
+{
+  "id": "new-project",
+  "number": "06",
+  "name": "PROJECT NAME",
+  "category": "المجال بالعربية",
+  "tag": "Industry in English",
+  "filter": "brand",
+  "description": "اكتبي نبذة مختصرة عن المشروع وطبيعة العمل المنفذ.",
+  "role": "صناعة المحتوى • إدارة الحملات الإعلانية",
+  "focus": ["محور العمل الأول", "محور العمل الثاني", "محور العمل الثالث"],
+  "images": ["assets/new-project-01.jpg", "assets/new-project-02.jpg"],
+  "videoUrl": "https://example.com/video-or-public-drive-link"
+}
