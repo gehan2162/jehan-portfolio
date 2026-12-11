@@ -18,7 +18,9 @@
       "assets/fan-03.jpg",
       "assets/fan-04.jpg",
       "assets/fan-05.jpg"
-    ]
+    ],
+    "filter": "brand",
+    "videoUrls": []
   },
   {
     "id": "firmus",
@@ -40,7 +42,8 @@
       "assets/firmus-04.jpg",
       "assets/firmus-05.jpg"
     ],
-    "videoUrl": "https://drive.google.com/drive/folders/1bz5ZeUVi5uWfXfCA6MzQIA1gCuX1ZBEL?usp=sharing"
+    "filter": "brand",
+    "videoUrls": []
   },
   {
     "id": "newcapital",
@@ -61,7 +64,9 @@
       "assets/newcapital-03.jpg",
       "assets/newcapital-04.jpg",
       "assets/newcapital-05.jpg"
-    ]
+    ],
+    "filter": "service",
+    "videoUrls": []
   },
   {
     "id": "elevators",
@@ -81,7 +86,9 @@
       "assets/elevators-02.jpg",
       "assets/elevators-03.jpg",
       "assets/elevators-04.jpg"
-    ]
+    ],
+    "filter": "service",
+    "videoUrls": []
   },
   {
     "id": "ittechs",
@@ -101,6 +108,8 @@
       "assets/ittechs-02.jpg",
       "assets/ittechs-03.jpg",
       "assets/ittechs-04.jpg"
-    ]
+    ],
+    "filter": "service",
+    "videoUrls": []
   }
 ]
