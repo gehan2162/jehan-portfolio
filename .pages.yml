@@ -1,32 +1,64 @@
 media:
   input: assets
-  output: assets
+  output: /assets
+
 content:
   - name: projects
-    label: Projects
+    label: المشروعات
     type: file
     path: projects.json
+    format: json
     list: true
     fields:
       - name: id
+        label: معرّف المشروع
         type: string
+        readonly: true
       - name: number
+        label: ترتيب المشروع
         type: string
       - name: name
+        label: اسم المشروع
         type: string
       - name: category
+        label: المجال
         type: string
       - name: tag
+        label: التصنيف الإنجليزي
         type: string
+      - name: filter
+        label: مجموعة العرض
+        type: select
+        options:
+          values:
+            - { name: brand, label: علامات تجارية }
+            - { name: service, label: خدمات ومشروعات }
       - name: description
+        label: وصف المشروع
         type: text
       - name: role
+        label: دوري في المشروع
         type: text
       - name: focus
+        label: نقاط التركيز
         type: string
         list: true
       - name: images
+        label: صور المشروع
         type: image
         list: true
-      - name: videoUrl
-        type: string
+      - name: videoUrls
+        label: فيديوهات المشروع
+        type: file
+        options:
+          path: videos
+          categories: [video]
+          extensions: [mp4, webm, m4v]
+          multiple:
+            max: 10
+          unique: true
+          rename: safe
+
+settings:
+  content:
+    merge: true
